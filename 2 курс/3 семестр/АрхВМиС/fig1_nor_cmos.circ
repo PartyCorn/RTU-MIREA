@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="2.7.1" version="1.0">
+This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
+<lib desc="#Wiring" name="0"/>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4"/>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#Base" name="6">
+    <tool name="Text Tool">
+      <a name="text" val=""/>
+      <a name="font" val="SansSerif plain 12"/>
+      <a name="halign" val="center"/>
+      <a name="valign" val="base"/>
+    </tool>
+  </lib>
+  <main name="fig1_nor_cmos"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings/>
+  <toolbar/>
+  <circuit name="fig1_nor_cmos">
+    <a name="circuit" val="fig1_nor_cmos"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="east"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <wire from="(200,100)" to="(260,100)"/>
+    <wire from="(300,160)" to="(320,160)"/>
+    <wire from="(300,240)" to="(320,240)"/>
+    <wire from="(140,100)" to="(160,100)"/>
+    <wire from="(280,180)" to="(280,200)"/>
+    <wire from="(280,260)" to="(280,280)"/>
+    <wire from="(260,240)" to="(270,240)"/>
+    <wire from="(260,160)" to="(270,160)"/>
+    <wire from="(260,160)" to="(260,240)"/>
+    <wire from="(320,160)" to="(320,240)"/>
+    <wire from="(120,60)" to="(120,80)"/>
+    <wire from="(180,60)" to="(180,80)"/>
+    <wire from="(100,100)" to="(110,100)"/>
+    <wire from="(260,100)" to="(360,100)"/>
+    <wire from="(320,240)" to="(320,300)"/>
+    <wire from="(60,200)" to="(100,200)"/>
+    <wire from="(60,260)" to="(100,260)"/>
+    <wire from="(260,100)" to="(260,160)"/>
+    <comp lib="0" loc="(140,100)" name="Transistor"/>
+    <comp lib="6" loc="(320,320)" name="Text">
+      <a name="text" val="GND"/>
+    </comp>
+    <comp lib="0" loc="(60,260)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="6" loc="(310,255)" name="Text">
+      <a name="text" val="N2"/>
+    </comp>
+    <comp lib="0" loc="(100,100)" name="Power"/>
+    <comp lib="6" loc="(310,175)" name="Text">
+      <a name="text" val="N1"/>
+    </comp>
+    <comp lib="0" loc="(320,300)" name="Ground"/>
+    <comp lib="0" loc="(360,100)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="Y"/>
+    </comp>
+    <comp lib="0" loc="(300,160)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="gate" val="br"/>
+    </comp>
+    <comp lib="0" loc="(60,200)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(100,260)" name="Tunnel">
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="6" loc="(210,115)" name="Text">
+      <a name="text" val="P2"/>
+    </comp>
+    <comp lib="0" loc="(280,200)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="6" loc="(100,80)" name="Text">
+      <a name="text" val="Vdd"/>
+    </comp>
+    <comp lib="0" loc="(280,280)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(120,60)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="6" loc="(150,115)" name="Text">
+      <a name="text" val="P1"/>
+    </comp>
+    <comp lib="0" loc="(180,60)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(200,100)" name="Transistor"/>
+    <comp lib="0" loc="(300,240)" name="Transistor">
+      <a name="type" val="n"/>
+      <a name="gate" val="br"/>
+    </comp>
+    <comp lib="0" loc="(100,200)" name="Tunnel">
+      <a name="label" val="A"/>
+    </comp>
+  </circuit>
+</project>

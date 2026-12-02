@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="2.7.1" version="1.0">
+  This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
+
+  <lib desc="#Wiring" name="0"/>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4"/>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#Base" name="6"/>
+  <main name="fig4_mux4to1"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <circuit name="fig4_mux4to1">
+    <a name="circuit" val="fig4_mux4to1"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="east"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <comp lib="0" loc="(60,60)" name="Pin">
+      <a name="label" val="a1"/>
+      <a name="tristate" val="false"/>
+    </comp>
+    <comp lib="1" loc="(140,60)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="0" loc="(60,120)" name="Pin">
+      <a name="label" val="a0"/>
+      <a name="tristate" val="false"/>
+    </comp>
+    <comp lib="1" loc="(140,120)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="1" loc="(560,280)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="0" loc="(60,290)" name="Pin">
+      <a name="label" val="I0"/>
+      <a name="tristate" val="false"/>
+    </comp>
+    <comp lib="1" loc="(560,360)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="0" loc="(60,370)" name="Pin">
+      <a name="label" val="I1"/>
+      <a name="tristate" val="false"/>
+    </comp>
+    <comp lib="1" loc="(560,440)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="0" loc="(60,450)" name="Pin">
+      <a name="label" val="I2"/>
+      <a name="tristate" val="false"/>
+    </comp>
+    <comp lib="1" loc="(560,520)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="0" loc="(60,530)" name="Pin">
+      <a name="label" val="I3"/>
+      <a name="tristate" val="false"/>
+    </comp>
+    <comp lib="1" loc="(800,400)" name="OR Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="4"/>
+    </comp>
+    <comp lib="0" loc="(860,400)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="F"/>
+    </comp>
+    <wire from="(60,60)" to="(100,60)"/>
+    <wire from="(100,60)" to="(100,40)"/>
+    <wire from="(100,40)" to="(360,40)"/>
+    <wire from="(100,60)" to="(120,60)"/>
+    <wire from="(140,60)" to="(340,60)"/>
+    <wire from="(60,120)" to="(100,120)"/>
+    <wire from="(100,120)" to="(100,100)"/>
+    <wire from="(100,100)" to="(320,100)"/>
+    <wire from="(100,120)" to="(120,120)"/>
+    <wire from="(140,120)" to="(300,120)"/>
+    <wire from="(340,270)" to="(530,270)"/>
+    <wire from="(300,280)" to="(530,280)"/>
+    <wire from="(60,290)" to="(530,290)"/>
+    <wire from="(340,350)" to="(530,350)"/>
+    <wire from="(320,360)" to="(530,360)"/>
+    <wire from="(60,370)" to="(530,370)"/>
+    <wire from="(360,430)" to="(530,430)"/>
+    <wire from="(300,440)" to="(530,440)"/>
+    <wire from="(60,450)" to="(530,450)"/>
+    <wire from="(360,510)" to="(530,510)"/>
+    <wire from="(320,520)" to="(530,520)"/>
+    <wire from="(60,530)" to="(530,530)"/>
+    <wire from="(360,40)" to="(360,510)"/>
+    <wire from="(340,60)" to="(340,350)"/>
+    <wire from="(320,100)" to="(320,520)"/>
+    <wire from="(300,120)" to="(300,440)"/>
+    <wire from="(560,280)" to="(700,280)"/>
+    <wire from="(700,280)" to="(700,380)"/>
+    <wire from="(700,380)" to="(770,380)"/>
+    <wire from="(560,360)" to="(680,360)"/>
+    <wire from="(680,360)" to="(680,390)"/>
+    <wire from="(680,390)" to="(770,390)"/>
+    <wire from="(560,520)" to="(700,520)"/>
+    <wire from="(700,520)" to="(700,420)"/>
+    <wire from="(700,420)" to="(770,420)"/>
+    <wire from="(560,440)" to="(680,440)"/>
+    <wire from="(680,440)" to="(680,410)"/>
+    <wire from="(680,410)" to="(770,410)"/>
+    <wire from="(800,400)" to="(860,400)"/>
+  </circuit>
+</project>
