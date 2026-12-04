@@ -12,3 +12,7 @@
 # Практическое задание №2. Вариант 15
 
 Доступен в репозитории [partycorn-edu/my-npm-depgraph](https://github.com/partycorn-edu/my-npm-depgraph).
+
+# Домашняя контрольная работа. Вариант 15
+
+Доступен в репозитории [partycorn-edu/confyaml](https://github.com/partycorn-edu/confyaml).
